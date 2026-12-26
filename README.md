@@ -9,14 +9,14 @@ The project predicts machine failures, identifies the likely faulty component an
 Detecting a machine faulty is often easy, but finding to find the cause of the faulty, we need sensor data searching, error logs, maintenance history, and repair instructions. 
 FaultLens brings these together to help engineers reach a repair faster. 
 
-'''mermaid
+```mermaid
 flowchart LR
     A[CSV files] --> B[(PostgreSQL)]
     B --> C[dbt features]
     C --> D[Failure model]
     D --> E[Repair assistant]
     F[Repair procedures] --> E
-'''
+```
 
 ## Results: 
 
