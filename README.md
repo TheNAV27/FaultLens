@@ -37,7 +37,7 @@ flowchart LR
 
 ## Limitations: 
 - Components are anonymous in the dataset, so their names are my assumption
--Results may not carry over the real equipment. 
+- Results may not carry over the real equipment. 
 - This is an independent project, not affiliated with any manufacturer. 
 
 
